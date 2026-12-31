@@ -67,6 +67,7 @@ import b2m10t1 from './lessons/cybersecurity/b2-m10-t1.html?raw'
 import b2m10t2 from './lessons/cybersecurity/b2-m10-t2.html?raw'
 import b2m10test from './lessons/cybersecurity/b2-m10-test.html?raw'
 import b2m10Hw from './lessons/cybersecurity/b2-m10-hw.html?raw'
+import b3m1t1 from './lessons/cybersecurity/b3-m1-t1.html?raw'
 import fsB1m1Program from './lessons/fullstack/b1-m1-program.html?raw'
 import fsB1m1WebTech from './lessons/fullstack/b1-m1-web-tech.html?raw'
 import fsB1m1Tags from './lessons/fullstack/b1-m1-tags.html?raw'
@@ -302,7 +303,28 @@ export const courses: Course[] = [
           },
         ],
       },
-      { id: 'block-3', title: 'Блок 3', modules: [] },
+      {
+        id: 'block-3',
+        title: 'Блок 3. Управління ризиками',
+        modules: [
+          {
+            id: 'b3-m1',
+            title: 'Модуль 1. Вступ до керування ризиками кібербезпеки',
+            lessons: [
+              { id: 'b3-m1-t1', title: 'Тема 1. Врядування, ризик і відповідність (GRC)', content: b3m1t1 },
+            ],
+          },
+          emptyModule(2, 'Основні концепції кібербезпеки', 'b3'),
+          emptyModule(3, 'Роль держави в галузі кібербезпеки', 'b3'),
+          emptyModule(4, 'Системи управління', 'b3'),
+          emptyModule(5, 'Управління відповідністю', 'b3'),
+          emptyModule(6, 'Основні процеси управління', 'b3'),
+          emptyModule(7, 'Концепції керування ідентифікацією та доступом (IAM)', 'b3'),
+          emptyModule(8, 'Технології IAM', 'b3'),
+          emptyModule(9, 'Загрози та вразливості', 'b3'),
+          emptyModule(10, 'Фінальний проєкт блоку', 'b3'),
+        ],
+      },
     ],
   },
   {
