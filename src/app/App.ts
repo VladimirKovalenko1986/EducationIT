@@ -215,7 +215,7 @@ export function App({ courses }: AppProps) {
                   },
                 })
               : undefined,
-          emptyText: block?.modules.length ? undefined : 'Матеріали цього блоку з’являться згодом',
+          emptyText: block?.modules.some((m) => m.lessons.length) ? undefined : 'Матеріали цього блоку з’являться згодом',
         })
       },
     }

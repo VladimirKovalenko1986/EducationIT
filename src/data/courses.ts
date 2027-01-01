@@ -410,4 +410,19 @@ export const courses: Course[] = [
       },
     ],
   },
+  {
+    id: 'speak-english',
+    title: 'Speak English',
+    description: 'Англійська мова для себе: вчимося говорити, розуміти на слух і не боятися помилок.',
+    // Заглушка: 3 блоки по 10 модулів, назви та уроки додамо пізніше
+    blocks: [1, 2, 3].map((b) => ({
+      id: `block-${b}`,
+      title: `Блок ${b}`,
+      modules: Array.from({ length: 10 }, (_, i) => ({
+        id: `en-b${b}-m${i + 1}`,
+        title: `Модуль ${i + 1}`,
+        lessons: [],
+      })),
+    })),
+  },
 ]
