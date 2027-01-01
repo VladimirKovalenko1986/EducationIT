@@ -72,6 +72,7 @@ import b3m1t2 from './lessons/cybersecurity/b3-m1-t2.html?raw'
 import b3m1Hw from './lessons/cybersecurity/b3-m1-hw.html?raw'
 import b3m2t1 from './lessons/cybersecurity/b3-m2-t1.html?raw'
 import b3m2t2 from './lessons/cybersecurity/b3-m2-t2.html?raw'
+import b3m2Hw from './lessons/cybersecurity/b3-m2-hw.html?raw'
 import fsB1m1Program from './lessons/fullstack/b1-m1-program.html?raw'
 import fsB1m1WebTech from './lessons/fullstack/b1-m1-web-tech.html?raw'
 import fsB1m1Tags from './lessons/fullstack/b1-m1-tags.html?raw'
@@ -326,6 +327,7 @@ export const courses: Course[] = [
             lessons: [
               { id: 'b3-m2-t1', title: 'Тема 1. Open Enterprise Security Architecture (O-ESA)', content: b3m2t1 },
               { id: 'b3-m2-t2', title: 'Тема 2. Принципи O-ESA', content: b3m2t2 },
+              { id: 'b3-m2-hw', title: 'Домашнє завдання', isTask: true, content: b3m2Hw },
             ],
           },
           emptyModule(3, 'Роль держави в галузі кібербезпеки', 'b3'),
