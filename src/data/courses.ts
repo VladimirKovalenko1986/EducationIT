@@ -80,6 +80,7 @@ import b3m3Hw from './lessons/cybersecurity/b3-m3-hw.html?raw'
 import b3m4t1 from './lessons/cybersecurity/b3-m4-t1.html?raw'
 import b3m4t2 from './lessons/cybersecurity/b3-m4-t2.html?raw'
 import b3m4Hw from './lessons/cybersecurity/b3-m4-hw.html?raw'
+import b3m5t1 from './lessons/cybersecurity/b3-m5-t1.html?raw'
 import fsB1m1Program from './lessons/fullstack/b1-m1-program.html?raw'
 import fsB1m1WebTech from './lessons/fullstack/b1-m1-web-tech.html?raw'
 import fsB1m1Tags from './lessons/fullstack/b1-m1-tags.html?raw'
@@ -356,7 +357,13 @@ export const courses: Course[] = [
               { id: 'b3-m4-hw', title: 'Домашнє завдання', isTask: true, content: b3m4Hw },
             ],
           },
-          emptyModule(5, 'Управління відповідністю', 'b3'),
+          {
+            id: 'b3-m5',
+            title: 'Модуль 5. Управління відповідністю',
+            lessons: [
+              { id: 'b3-m5-t1', title: 'Тема 1. Управління ризиками', content: b3m5t1 },
+            ],
+          },
           emptyModule(6, 'Основні процеси управління', 'b3'),
           emptyModule(7, 'Концепції керування ідентифікацією та доступом (IAM)', 'b3'),
           emptyModule(8, 'Технології IAM', 'b3'),
