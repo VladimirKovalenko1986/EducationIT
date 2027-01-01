@@ -76,6 +76,7 @@ import b3m2Hw from './lessons/cybersecurity/b3-m2-hw.html?raw'
 import b3m3t1 from './lessons/cybersecurity/b3-m3-t1.html?raw'
 import b3m3t2 from './lessons/cybersecurity/b3-m3-t2.html?raw'
 import b3m3Extra from './lessons/cybersecurity/b3-m3-extra.html?raw'
+import b3m3Hw from './lessons/cybersecurity/b3-m3-hw.html?raw'
 import fsB1m1Program from './lessons/fullstack/b1-m1-program.html?raw'
 import fsB1m1WebTech from './lessons/fullstack/b1-m1-web-tech.html?raw'
 import fsB1m1Tags from './lessons/fullstack/b1-m1-tags.html?raw'
@@ -340,6 +341,7 @@ export const courses: Course[] = [
               { id: 'b3-m3-t1', title: 'Тема 1. Роль держави в галузі кібербезпеки', content: b3m3t1 },
               { id: 'b3-m3-t2', title: 'Тема 2. Законодавство України і стандарти у сфері кібербезпеки', content: b3m3t2 },
               { id: 'b3-m3-extra', title: 'Додаткові матеріали до модуля (детальний огляд законів)', content: b3m3Extra },
+              { id: 'b3-m3-hw', title: 'Домашнє завдання', isTask: true, content: b3m3Hw },
             ],
           },
           emptyModule(4, 'Системи управління', 'b3'),
