@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 1100" font-family="Arial, Helvetica, sans-serif" font-size="56" text-anchor="middle">
+<rect width="1180" height="1100" fill="#fff"/>
+<g fill="#4c70bc" fill-opacity=".5" stroke="#fff" stroke-width="3">
+<circle cx="590" cy="350" r="316"/>
+<circle cx="360" cy="746" r="316"/>
+<circle cx="820" cy="746" r="316"/>
+</g>
+<g fill="#111">
+<text x="590" y="290">ІТ-аудит</text>
+<text x="270" y="780">Фінансовий</text><text x="270" y="848">аудит</text>
+<text x="910" y="780">Операційний</text><text x="910" y="848">аудит</text>
+</g>
+</svg>

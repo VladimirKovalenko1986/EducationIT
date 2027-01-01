@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 1040" font-family="Arial, Helvetica, sans-serif" font-size="76" text-anchor="middle">
+<defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="2.6" markerHeight="2.6" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#b3bfe0"/></marker></defs>
+<rect width="1340" height="1040" fill="#fff"/>
+<g fill="none" stroke="#b3bfe0" stroke-width="34" marker-end="url(#a)">
+<path d="M985 185Q1060 240 1080 322"/>
+<path d="M1080 690Q1055 785 1008 830"/>
+<path d="M355 855Q280 800 260 718"/>
+<path d="M260 350Q285 255 332 210"/>
+</g>
+<g fill="#4c70bc">
+<rect x="375" y="40" width="590" height="292" rx="48"/>
+<rect x="710" y="375" width="590" height="292" rx="48"/>
+<rect x="375" y="710" width="590" height="292" rx="48"/>
+<rect x="40" y="375" width="590" height="292" rx="48"/>
+</g>
+<g fill="#fff">
+<text x="670" y="212">Плануй</text>
+<text x="1005" y="547">Роби</text>
+<text x="670" y="845">Перевіряй</text>
+<text x="670" y="935" font-size="60" font-weight="bold">Аудит!</text>
+<text x="335" y="547">Виправляй</text>
+</g>
+</svg>
