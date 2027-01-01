@@ -78,6 +78,7 @@ import b3m3t2 from './lessons/cybersecurity/b3-m3-t2.html?raw'
 import b3m3Extra from './lessons/cybersecurity/b3-m3-extra.html?raw'
 import b3m3Hw from './lessons/cybersecurity/b3-m3-hw.html?raw'
 import b3m4t1 from './lessons/cybersecurity/b3-m4-t1.html?raw'
+import b3m4t2 from './lessons/cybersecurity/b3-m4-t2.html?raw'
 import fsB1m1Program from './lessons/fullstack/b1-m1-program.html?raw'
 import fsB1m1WebTech from './lessons/fullstack/b1-m1-web-tech.html?raw'
 import fsB1m1Tags from './lessons/fullstack/b1-m1-tags.html?raw'
@@ -350,6 +351,7 @@ export const courses: Course[] = [
             title: 'Модуль 4. Системи управління',
             lessons: [
               { id: 'b3-m4-t1', title: 'Тема 1. Як побудувати СУІБ', content: b3m4t1 },
+              { id: 'b3-m4-t2', title: 'Тема 2. Створення політик', content: b3m4t2 },
             ],
           },
           emptyModule(5, 'Управління відповідністю', 'b3'),
