@@ -73,6 +73,7 @@ import b3m1Hw from './lessons/cybersecurity/b3-m1-hw.html?raw'
 import b3m2t1 from './lessons/cybersecurity/b3-m2-t1.html?raw'
 import b3m2t2 from './lessons/cybersecurity/b3-m2-t2.html?raw'
 import b3m2Hw from './lessons/cybersecurity/b3-m2-hw.html?raw'
+import b3m3t1 from './lessons/cybersecurity/b3-m3-t1.html?raw'
 import fsB1m1Program from './lessons/fullstack/b1-m1-program.html?raw'
 import fsB1m1WebTech from './lessons/fullstack/b1-m1-web-tech.html?raw'
 import fsB1m1Tags from './lessons/fullstack/b1-m1-tags.html?raw'
@@ -330,7 +331,13 @@ export const courses: Course[] = [
               { id: 'b3-m2-hw', title: 'Домашнє завдання', isTask: true, content: b3m2Hw },
             ],
           },
-          emptyModule(3, 'Роль держави в галузі кібербезпеки', 'b3'),
+          {
+            id: 'b3-m3',
+            title: 'Модуль 3. Роль держави в галузі кібербезпеки',
+            lessons: [
+              { id: 'b3-m3-t1', title: 'Тема 1. Роль держави в галузі кібербезпеки', content: b3m3t1 },
+            ],
+          },
           emptyModule(4, 'Системи управління', 'b3'),
           emptyModule(5, 'Управління відповідністю', 'b3'),
           emptyModule(6, 'Основні процеси управління', 'b3'),
